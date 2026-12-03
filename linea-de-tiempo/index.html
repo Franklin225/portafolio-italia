@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Línea de tiempo interactiva de la evolución de la globalización en 18 hitos, de 1870 a 2025. Franklin Cuellar Osorio, UNAD.">
+<title>Globalización en 18 hitos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tl.css">
+</head>
+<body>
+<div class="progress" id="progress"></div>
+
+<header class="band top">
+ <div class="wrap">
+  <h1>La globalización en 18 hitos, de 1870 a 2025</h1>
+  <p class="lead">La integración económica del mundo avanza cuando una tecnología abarata el transporte o la comunicación y cuando los países acuerdan reglas comunes; retrocede con guerras, crisis y proteccionismo. Esta línea de tiempo sigue ese movimiento a escala real y explica qué significa cada hito para los negocios internacionales.</p>
+  <p class="def">El Fondo Monetario Internacional [FMI] define la globalización como la integración creciente de las economías del mundo, en particular por el movimiento de bienes, servicios y capitales a través de las fronteras (FMI, 2008). Esta línea de tiempo desarrolla la temática que el curso aborda en Ortiz Velásquez (2019, pp. 1-27).</p>
+  <p class="byline"><b>Franklin Cuellar Osorio</b> · Fundamentos de los Negocios Internacionales (127001), grupo 127001_15 · Tutor: Nicolas Garcés Castillo · UNAD · Tarea 2, aporte individual</p>
+ </div>
+</header>
+
+<main>
+<section class="band metro-band" aria-label="Línea de tiempo interactiva">
+ <div class="wrap">
+  <div class="controls">
+   <div class="chips" id="chips" role="group" aria-label="Filtrar por tipo de hito"></div>
+   <div class="playbox">
+    <button class="btn" id="prev" type="button" aria-label="Hito anterior">Anterior</button>
+    <button class="btn solid" id="play" type="button" aria-pressed="false">Recorrer</button>
+    <button class="btn" id="next" type="button" aria-label="Hito siguiente">Siguiente</button>
+   </div>
+  </div>
+  <div class="metro-scroll">
+   <div class="metro" id="metro">
+    <div class="eras" id="eras"></div>
+    <div class="line" id="line"></div>
+    <div class="stations" id="stations" role="listbox" aria-label="Hitos"></div>
+    <div class="axis" id="axis"></div>
+   </div>
+  </div>
+  <p class="hint">Toque una estación, use las flechas del teclado o pulse "Recorrer". El largo de cada tramo es proporcional al tiempo transcurrido.</p>
+  <article class="detail" id="detail" aria-live="polite"></article>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap">
+  <h2>Los 18 hitos, etapa por etapa</h2>
+  <p class="sub">Cada ficha responde tres preguntas: qué pasó, por qué importa y qué implica para una empresa que hace negocios internacionales.</p>
+  <div id="list"></div>
+ </div>
+</section>
+
+<section class="band lessons">
+ <div class="wrap">
+  <h2>Lo que enseña la línea de tiempo</h2>
+  <div class="lgrid">
+   <div class="lesson"><span class="ln">1</span><h3>Dos motores que se refuerzan</h3><p>Cada salto de integración combina una tecnología (vapor y telégrafo, contenedor, web) con reglas comunes (patrón oro, GATT, OMC, acuerdos regionales). Ninguno basta por sí solo.</p></div>
+   <div class="lesson"><span class="ln">2</span><h3>La globalización es reversible</h3><p>1914-1945, 2009, 2020 y 2025 muestran que el acceso a un mercado puede cerrarse en meses. Para una empresa, el riesgo país y la diversificación de mercados no son opcionales.</p></div>
+   <div class="lesson"><span class="ln">3</span><h3>El centro de gravedad se movió</h3><p>Del Atlántico Norte del siglo XIX a Asia tras el ingreso de China a la OMC en 2001. Competir hoy significa competir con cadenas de suministro asiáticas.</p></div>
+   <div class="lesson"><span class="ln">4</span><h3>Colombia llegó tarde y por acuerdos</h3><p>Se abrió en 1990, cuando la segunda gran ola ya estaba en marcha, y su apertura real fue limitada. Con una OMC estancada, sus acuerdos, como el de la Unión Europea de 2013, son la vía práctica para internacionalizarse.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="band refs-band">
+ <div class="wrap">
+  <h2>Referencias</h2>
+  <div class="refs" id="refs"></div>
+ </div>
+</section>
+</main>
+
+<footer class="band foot">
+ <div class="wrap">Franklin Cuellar Osorio · Universidad Nacional Abierta y a Distancia (UNAD), Escuela de Ciencias Administrativas, Contables, Económicas y de Negocios · Diciembre de 2026 · Portafolio colaborativo del grupo: <a href="/">Italia como mercado para empresas colombianas</a></div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="hitos.js"></script>
+<script src="tl.js"></script>
+</body>
+</html>
